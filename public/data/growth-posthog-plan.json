@@ -1,0 +1,79 @@
+{
+  "status": "Proposed measurement design; no internal analytics access",
+  "source": "https://wellfound.com/jobs/5305482-growth-marketer-project-based-remote",
+  "identity": "Anonymous distinct_id before signup; identify after verified signup; do not send email, payment data or raw search text. Deduplicate backend events by event_id; respect consent.",
+  "events": [
+    [
+      "landing_view",
+      "First visible page view of the initiative landing page per session",
+      "client",
+      "locale,utm_source,utm_campaign"
+    ],
+    [
+      "cta_click",
+      "Click on a nav, hero or audience link already tagged on the site",
+      "client",
+      "cta_name,section,locale"
+    ],
+    [
+      "form_start",
+      "First interaction with any field of the conversation form",
+      "client",
+      "role,locale,utm_source"
+    ],
+    [
+      "contact_submit",
+      "Contact Submit event fires when the conversation form is sent",
+      "client",
+      "role,has_company,utm_source"
+    ],
+    [
+      "lead_captured",
+      "Server accepts a form submission and stores the lead",
+      "server",
+      "role,referral_flag,initiative"
+    ],
+    [
+      "referral_submitted",
+      "Submission sent with the introducing or referring someone role chosen",
+      "server",
+      "referrer_source,initiative"
+    ],
+    [
+      "reply_sent",
+      "First human reply sent to a submission",
+      "server",
+      "role,hours_to_reply,initiative"
+    ],
+    [
+      "call_booked",
+      "A half hour conversation is booked with leadership",
+      "server",
+      "role,initiative,channel"
+    ],
+    [
+      "call_held",
+      "The booked half hour conversation takes place",
+      "server",
+      "role,initiative,channel"
+    ],
+    [
+      "match_made",
+      "A founder and an advisor are matched into a cohort",
+      "server",
+      "domain,initiative,role"
+    ],
+    [
+      "video_play",
+      "Walkthrough video played past three seconds",
+      "client",
+      "page,variant"
+    ],
+    [
+      "newsletter_signup",
+      "A founder joins the biweekly letter",
+      "client",
+      "source_page,initiative"
+    ]
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "checkedAt": "2026-12-28",
+  "contentPages": [
+    [
+      "Home",
+      "홈",
+      "https://advsry.org/"
+    ],
+    [
+      "For Founders",
+      "파운더용",
+      "https://advsry.org/#for-founders"
+    ],
+    [
+      "The five domains",
+      "다섯 개 자문 영역",
+      "https://advsry.org/#domains"
+    ],
+    [
+      "How it's built",
+      "운영 방식",
+      "https://advsry.org/#how-its-built"
+    ],
+    [
+      "For Advisors",
+      "어드바이저용",
+      "https://advsry.org/#for-advisors"
+    ],
+    [
+      "What happens next (4 steps)",
+      "진행 절차 4단계",
+      "https://advsry.org/#what-happens-next"
+    ],
+    [
+      "Start a conversation",
+      "상담 신청",
+      "https://advsry.org/#contact"
+    ],
+    [
+      "Accessibility statement",
+      "접근성 선언",
+      "https://advsry.org/accessibility"
+    ]
+  ],
+  "competitors": [
+    {
+      "name": "AdvisoryCloud",
+      "price": "Advisor free; Executive $495/quarter; VIP $4,950/year",
+      "free": [
+        "Advisory board / advisor marketplace where executives publish profiles and companies browse advisors — the closest public parallel to a curated advisor network.",
+        "임원이 프로필을 올리고 기업이 어드바이저를 열람하는 어드바이저 보드·마켓플레이스로, 큐레이션 어드바이저 네트워크와 가장 가까운 공개 서비스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://advisorycloud.com/pricing",
+      "note": [
+        "Advisory board / advisor marketplace where executives publish profiles and companies browse advisors — the closest public parallel to a curated advisor network.",
+        "임원이 프로필을 올리고 기업이 어드바이저를 열람하는 어드바이저 보드·마켓플레이스로, 큐레이션 어드바이저 네트워크와 가장 가까운 공개 서비스."
+      ]
+    },
+    {
+      "name": "Clarity.fm",
+      "price": "Per-expert per-minute rate (e.g. $16.67/min on the listing served for /pricing)",
+      "free": [
+        "Marketplace to book paid calls with vetted experts and advisors; pricing is per-minute and set by each expert.",
+        "검증된 전문가·어드바이저와 유료 통화를 예약하는 마켓플레이스로, 요금은 전문가가 정한 분당 과금."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://clarity.fm/pricing",
+      "note": [
+        "Marketplace to book paid calls with vetted experts and advisors; pricing is per-minute and set by each expert.",
+        "검증된 전문가·어드바이저와 유료 통화를 예약하는 마켓플레이스로, 요금은 전문가가 정한 분당 과금."
+      ]
+    },
+    {
+      "name": "GrowthMentor",
+      "price": "$99/mo or $891/yr",
+      "free": [
+        "Membership marketplace of 750+ vetted mentors who take calls with founders and growth marketers.",
+        "750명 이상의 검증 멘토가 창업자·그로스 마케터와 통화하는 멤버십 멘토 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://growthmentor.com/pricing",
+      "note": [
+        "Membership marketplace of 750+ vetted mentors who take calls with founders and growth marketers.",
+        "750명 이상의 검증 멘토가 창업자·그로스 마케터와 통화하는 멤버십 멘토 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Intro.co",
+      "price": "No public pricing page (/pricing returns 404); sessions priced per expert",
+      "free": [
+        "Marketplace to book video consultations with top business leaders, including fractional advisors.",
+        "비즈니스 리더와의 화상 자문을 예약하는 마켓플레이스로, 프랙셔널 어드바이저 영역도 포함."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://intro.co/pricing",
+      "note": [
+        "Marketplace to book video consultations with top business leaders, including fractional advisors.",
+        "비즈니스 리더와의 화상 자문을 예약하는 마켓플레이스로, 프랙셔널 어드바이저 영역도 포함."
+      ]
+    },
+    {
+      "name": "Umbrex",
+      "price": "—",
+      "free": [
+        "Membership network of independent management consultants, staffed on client projects.",
+        "독립 경영 컨설턴트들의 멤버십 네트워크로, 고객 프로젝트에 배치된다."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://umbrex.com/pricing",
+      "note": [
+        "Membership network of independent management consultants, staffed on client projects.",
+        "독립 경영 컨설턴트들의 멤버십 네트워크로, 고객 프로젝트에 배치된다."
+      ]
+    },
+    {
+      "name": "Catalant",
+      "price": "Not published (the /pricing page is a pricing-strategy service page, not plan pricing)",
+      "free": [
+        "Expert marketplace that matches companies with independent consultants and operators for project work.",
+        "기업과 독립 컨설턴트·운영 전문가를 프로젝트 단위로 매칭하는 전문가 마켓플레이스."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://www.catalant.com/pricing",
+      "note": [
+        "Expert marketplace that matches companies with independent consultants and operators for project work.",
+        "기업과 독립 컨설턴트·운영 전문가를 프로젝트 단위로 매칭하는 전문가 마켓플레이스."
+      ]
+    },
+    {
+      "name": "Boardy",
+      "price": "Not published (no /pricing page)",
+      "free": [
+        "AI 'superconnector' that makes warm introductions for founders to investors, customers, talent and peers.",
+        "창업자를 투자자·고객·인재·동료에게 웜 인트로로 연결해 주는 AI 슈퍼커넥터."
+      ],
+      "flow": [
+        "",
+        ""
+      ],
+      "url": "https://boardy.ai",
+      "note": [
+        "AI 'superconnector' that makes warm introductions for founders to investors, customers, talent and peers.",
+        "창업자를 투자자·고객·인재·동료에게 웜 인트로로 연결해 주는 AI 슈퍼커넥터."
+      ]
+    }
+  ],
+  "demand": [
+    {
+      "title": [
+        "How do companies usually find a fractional CMO or senior growth marketer?",
+        "How do companies usually find a fractional CMO or senior growth marketer?"
+      ],
+      "url": "https://www.reddit.com/r/EntrepreneurRideAlong/comments/1vsv4ng/how_do_companies_usually_find_a_fractional_cmo_or/",
+      "note": [
+        "A founder with working acquisition channels asks where peers actually find senior part-time growth help; the top reply is a B2B growth agency saying its clients come through referrals.",
+        "인수 채널은 돌아가지만 성장 전략을 맡아줄 시니어가 필요한 창업자가 어디서 프랙셔널 CMO를 구하는지 묻는 글. 최상위 답글은 B2B 성장 대행사가 고객 대부분을 소개로 받는다고 답한다."
+      ]
+    },
+    {
+      "title": [
+        "Is fractional CMO / COO even worth it?",
+        "Is fractional CMO / COO even worth it?"
+      ],
+      "url": "https://www.reddit.com/r/advancedentepreneur/comments/1wp8h40/is_fractional_cmo_coo_even_worth_it/",
+      "note": [
+        "Founders debate whether fractional CMO/COO help actually moves the needle; replies stress the right person for the growth stage and measuring value through 90-day deliverables.",
+        "프랙셔널 CMO·COO가 정말 효과가 있는지 창업자들이 토론하는 글. 답글들은 성장 단계에 맞는 사람인지가 중요하고 90일 성과물로 가치를 측정해야 한다고 강조한다."
+      ]
+    },
+    {
+      "title": [
+        "Advisor - trial period with no clear expectations added at the last second (I will not promote)",
+        "Advisor - trial period with no clear expectations added at the last second (I will not promote)"
+      ],
+      "url": "https://www.reddit.com/r/startups/comments/1vzn8mr/",
+      "note": [
+        "An advisor negotiating a first advisory-only role says the CEO capped equity at 0.2% and added a 60-day trial at the last minute with no defined success criteria.",
+        "첫 자문 역할 조건을 협상하는 자문가가 CEO가 지분을 0.2%로 제한하고, 성공 기준도 없이 60일 체험 조항을 마지막에 끼워 넣었다고 토로하는 글."
+      ]
+    }
+  ],
+  "external": [
+    {
+      "name": "LinkedIn (advsrydotorg)",
+      "url": "https://www.linkedin.com/company/advsrydotorg",
+      "kind": [
+        "Official profile listed on Crunchbase and Himalayas",
+        "Crunchbase·Himalayas에 등록된 공식 프로필"
+      ]
+    },
+    {
+      "name": "LinkedIn (stealth-advisor-network, linked from site)",
+      "url": "https://www.linkedin.com/company/stealth-advisor-network",
+      "kind": [
+        "Profile linked from the site footer and schema",
+        "사이트 푸터·스키마에 연결된 프로필"
+      ]
+    },
+    {
+      "name": "Crunchbase",
+      "url": "https://www.crunchbase.com/organization/the-advisory-60b1",
+      "kind": [
+        "Company directory",
+        "기업 디렉터리"
+      ]
+    },
+    {
+      "name": "Himalayas",
+      "url": "https://himalayas.app/companies/the-advisory",
+      "kind": [
+        "Company directory (founded 2026, CEO Alan Lavian, 1-10 employees)",
+        "기업 디렉터리(2026년 설립, CEO Alan Lavian, 1-10명)"
+      ]
+    },
+    {
+      "name": "Wellfound",
+      "url": "https://wellfound.com/company/the-advisory-1",
+      "kind": [
+        "Company profile and job board (1-10 employees, 2 jobs)",
+        "기업 프로필·채용 보드(1-10명, 공고 2건)"
+      ]
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/theadvsry",
+      "kind": [
+        "Social profile listed by directory, not verified in session",
+        "디렉터리에 등재된 소셜 계정, 이번 세션에서 직접 확인 안 함"
+      ]
+    }
+  ],
+  "experiments": [
+    {
+      "priority": "P0",
+      "title": [
+        "Make the launch site indexable",
+        "공개 사이트 색인 허용하기"
+      ],
+      "body": [
+        "On 2026-12-28 advsry.org serves a preview build: robots.txt disallows every agent, the page meta is noindex, nofollow, and the sitemap points at theadvisory.nyc. Search engines and AI answer engines can never cite the site while this stands, so LinkedIn or content work cannot compound.",
+        "2026-12-28 기준 advsry.org는 미리보기 빌드를 내보내고 있습니다. robots.txt가 모든 에이전트를 막고, 페이지 메타는 noindex, nofollow이며, 사이트맵은 theadvisory.nyc를 가리킵니다. 이 상태에서는 검색엔진과 AI 답변 엔진이 사이트를 인용할 수 없어 링크드인이나 콘텐츠 작업이 쌓이지 않습니다."
+      ],
+      "hypothesis": [
+        "Clearing noindex and the robots block on the one public domain, with a sitemap that matches it, gets the site indexed and earns first organic impressions and AI citations within six weeks.",
+        "공개 도메인 하나에서 noindex와 robots 차단을 풀고 같은 도메인의 사이트맵을 제출하면 6주 안에 색인되고 첫 자연 검색 노출과 AI 인용이 생깁니다."
+      ],
+      "test": [
+        "Staged rollout over six weeks: the launch domain becomes indexable while the preview domain stays blocked as the control; compare indexed pages, impressions and AI referral sessions before and after with the same headlines on both.",
+        "6주 단계 적용: 런칭 도메인만 색인되게 하고 미리보기 도메인은 대조군으로 막아 둡니다. 같은 문구를 유지한 채 색인 페이지, 노출, AI 유입 세션을 전후로 비교합니다."
+      ],
+      "kpi": [
+        "Indexed pages, organic impressions and AI referral sessions per week.",
+        "주간 색인 페이지, 자연 검색 노출, AI 유입 세션."
+      ],
+      "guardrail": [
+        "Preview and staging builds stay blocked; no unfinished page is exposed.",
+        "미리보기와 스테이징 빌드는 계속 차단되고 미완성 페이지가 노출되지 않아야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "site-noindex-preview"
+        ],
+        "reviewTopics": [
+          "discoverability"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": true,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P0",
+      "title": [
+        "A shorter founder first form",
+        "대표 우선 간단 양식 시험"
+      ],
+      "body": [
+        "The contact form asks every visitor for name, email, company, a required four way role choice of founder, advisor, referral or other, and a message before a founder can say hello. Advisors and referrers need extra fields, so one form serves three very different jobs (advsry.org, 2026-12-28).",
+        "문의 양식은 대표가 인사를 건네기도 전에 이름, 이메일, 회사, 필수 선택인 대표·어드바이저·소개·기타 네 가지 역할, 메시지를 모두 묻습니다. 어드바이저와 소개하는 사람에게는 추가 칸이 필요해, 양식 하나가 성격이 다른 세 가지 일을 함께 처리하고 있습니다(2026-12-28 advsry.org 확인)."
+      ],
+      "hypothesis": [
+        "Splitting the form so a founder answers two questions first lifts completed submissions without lowering the share of qualified conversations.",
+        "대표가 먼저 두 가지만 답하는 양식으로 나누면 자격 있는 대화 비율을 떨어뜨리지 않으면서 제출 완료가 늘어납니다."
+      ],
+      "test": [
+        "A/B on the initiative landing page and contact section: current form vs founder first two step form, 50/50 traffic, four weeks or 150 submissions per arm.",
+        "이니셔티브 랜딩과 문의 영역에서 A/B: 현재 양식 대비 대표 우선 두 단계 양식, 50/50 분배, 4주 또는 버전당 150건 제출까지."
+      ],
+      "kpi": [
+        "Form completion rate and qualified conversations per 100 visits.",
+        "양식 완료율과 방문 100회당 자격 있는 대화 수."
+      ],
+      "guardrail": [
+        "Advisor and referral submissions stay at or above the baseline.",
+        "어드바이저와 소개 제출이 기준선 이상을 유지해야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "form-four-role-choice"
+        ],
+        "reviewTopics": [
+          "ease of contact"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Offer a booking link in the reply",
+        "회신에 예약 링크 넣기"
+      ],
+      "body": [
+        "The site promises every submission hears back and that promising matches get a half hour conversation, but it shows no way to schedule one. The posting lists systems that turn interest into booked conversations with leadership as a deliverable.",
+        "사이트는 모든 제출에 답하고 가능성이 보이면 30분 대화를 갖는다고 약속하지만 예약 방법은 보이지 않습니다. 공고는 관심을 경영진과의 예약 대화로 바꾸는 시스템을 산출물로 꼽습니다."
+      ],
+      "hypothesis": [
+        "Including one booking link in the first reply shortens the time from submission to a booked half hour and raises calls held per month.",
+        "첫 회신에 예약 링크 하나를 넣으면 제출에서 30분 예약까지 걸리는 시간이 줄고 월별 진행 통화가 늘어납니다."
+      ],
+      "test": [
+        "Alternate weeks for eight weeks: replies with a booking link vs replies asking for available times, measured per 50 replies in each arm.",
+        "8주 동안 주 단위 교차: 예약 링크를 넣은 회신과 가능한 시간을 묻는 회신을 비교하고 각 50건 회신당으로 측정합니다."
+      ],
+      "kpi": [
+        "Median hours to a booked call and calls held per 50 replies.",
+        "예약까지 걸린 중간 시간과 회신 50건당 진행 통화 수."
+      ],
+      "guardrail": [
+        "No show rate does not rise and first reply stays within two days.",
+        "노쇼율이 오르지 않고 첫 회신이 이틀 안에 유지되어야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "no-booking-path"
+        ],
+        "reviewTopics": [
+          "responsiveness"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": true
+      }
+    },
+    {
+      "priority": "P1",
+      "title": [
+        "Put the walkthrough video on the page",
+        "안내 영상을 랜딩에 올리기"
+      ],
+      "body": [
+        "The four step process (we read it, we reply, a half hour conversation, a match or a wait) lives as text low on the page, and a new initiative has no proof yet that it is established from day one.",
+        "네 단계 과정, 즉 읽기, 회신, 30분 대화, 매칭 또는 대기는 페이지 아래쪽에 글로만 있습니다. 새 이니셔티브에는 첫날부터 자리 잡았다는 근거가 아직 없습니다."
+      ],
+      "hypothesis": [
+        "A sixty second founder walkthrough next to the form makes the promise easier to trust and lifts form starts.",
+        "양식 옆에 60초 대표 안내 영상을 두면 약속을 믿기 쉬워져 양식 시작이 늘어납니다."
+      ],
+      "test": [
+        "A/B on the landing hero: static text vs the short walkthrough video with the same headline, 50/50 traffic for four weeks.",
+        "랜딩 첫 화면 A/B: 같은 헤드라인에서 정적 텍스트와 짧은 안내 영상을 50/50으로 4주간 비교합니다."
+      ],
+      "kpi": [
+        "Form start rate and landing page to video play rate.",
+        "양식 시작률과 랜딩 대비 영상 재생률."
+      ],
+      "guardrail": [
+        "Largest contentful paint stays under 2.5 seconds on mobile.",
+        "모바일 최대 콘텐츠 페인트가 2.5초 아래를 유지해야 합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "process-buried-as-text"
+        ],
+        "reviewTopics": [],
+        "pages": [
+          0,
+          1
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    },
+    {
+      "priority": "P2",
+      "title": [
+        "Ask advisors for warm introductions",
+        "어드바이저 소개 부탁 루프"
+      ],
+      "body": [
+        "The contact form already has an Introducing or referring someone option with referral name and email fields, but nothing on the site asks the fifteen founding advisors to use it.",
+        "문의 양식에는 이미 소개하는 분 선택지와 소개받는 사람의 이름·이메일 칸이 있지만, 사이트 어디에서도 창립 어드바이저 15명에게 이 선택지를 써 달라고 부탁하지 않습니다."
+      ],
+      "hypothesis": [
+        "A monthly two line referral ask to half the cohort produces more qualified founder submissions per hour than cold outbound.",
+        "cohort 절반에게 매달 두 줄짜리 소개 부탁을 보내면 콜드 아웃바운드보다 시간당 자격 있는 대표 제출이 더 많이 나옵니다."
+      ],
+      "test": [
+        "Split the founding cohort: half get the monthly referral note for eight weeks, half do not; compare referral submissions received per advisor.",
+        "창립 cohort를 나눠 절반에만 8주간 월별 소개 부탁을 보내고 어드바이저당 받은 소개 제출을 비교합니다."
+      ],
+      "kpi": [
+        "Referral submissions per advisor per month and share that reach a half hour call.",
+        "어드바이저당 월별 소개 제출 수와 30분 통화까지 간 비율."
+      ],
+      "guardrail": [
+        "Advisor reply rate to the ask stays above 30 percent; stop if it drops.",
+        "부탁에 대한 어드바이저 응답률이 30퍼센트 이상을 유지해야 하며 떨어지면 중단합니다."
+      ],
+      "evidence": {
+        "audit": [
+          "referral-option-unused"
+        ],
+        "reviewTopics": [
+          "referrals"
+        ],
+        "pages": [
+          0
+        ],
+        "keywords": 3,
+        "competitors": false,
+        "demand": false
+      }
+    }
+  ],
+  "clusters": [
+    {
+      "id": "brand",
+      "name": [
+        "The Advisory brand",
+        "The Advisory 브랜드"
+      ],
+      "color": "#7048e8",
+      "match": "the advisory|advsry|theadvisory|stealth advisor network"
+    },
+    {
+      "id": "find-advisor",
+      "name": [
+        "Finding an advisor",
+        "어드바이저 찾기"
+      ],
+      "color": "#1c7ed6",
+      "match": "how to find (a |an )?(startup )?advisor|find (a |an )?(startup )?advisor|startup advisors?|advisor network|advisor for (my|your) startup|startup mentors?|startup mentoring|mentoring program|business advisor"
+    },
+    {
+      "id": "equity-comp",
+      "name": [
+        "Advisor equity and pay",
+        "어드바이저 지분·보상"
+      ],
+      "color": "#b7791f",
+      "match": "advisor equity|advisors get equity|advisors get paid|advisor (agreement|compensation|standard template)|equity for advisors|advisor shares"
+    },
+    {
+      "id": "fractional-board",
+      "name": [
+        "Fractional and advisory board",
+        "프랙셔널·자문단"
+      ],
+      "color": "#5f3dc4",
+      "match": "fractional advis(or|ory|ory services|ory board)|advisory board( member| vs board of directors| meaning| meeting)?|board of directors"
+    },
+    {
+      "id": "fundraising-strategy",
+      "name": [
+        "Fundraising and go to market",
+        "펀딩·시장 진입 자문"
+      ],
+      "color": "#c0562f",
+      "match": "fundraising advis(or|ory|ory services|ory firm)|capital markets|go to market (advisor|advisory|consultant|strategy)|growth advisor|growth strategy"
+    },
+    {
+      "id": "domain-experts",
+      "name": [
+        "Domain experts",
+        "영역별 전문가"
+      ],
+      "color": "#495057",
+      "match": "startup lawyer|legal advisor|technology advisor|fractional cto|brand advisor|branding consultant|business development advisor|operator advisor"
+    },
+    {
+      "id": "other",
+      "name": [
+        "Other",
+        "기타"
+      ],
+      "color": "#868e96",
+      "match": ".*"
+    }
+  ],
+  "order": [
+    "brand",
+    "find-advisor",
+    "equity-comp",
+    "fractional-board",
+    "fundraising-strategy",
+    "domain-experts",
+    "other"
+  ],
+  "topicNames": {
+    "pricing": [
+      "Pricing & billing",
+      "가격·결제"
+    ],
+    "support": [
+      "Support",
+      "고객 지원"
+    ],
+    "reliability": [
+      "Reliability",
+      "안정성"
+    ],
+    "onboarding": [
+      "Onboarding",
+      "온보딩"
+    ],
+    "value": [
+      "Value",
+      "가치"
+    ],
+    "trust": [
+      "Trust",
+      "신뢰"
+    ],
+    "eligibility": [
+      "Eligibility",
+      "자격"
+    ],
+    "other": [
+      "Other",
+      "기타"
+    ]
+  }
+}

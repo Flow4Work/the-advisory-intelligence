@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-12-28",
+  "source": "Google Keyword Planner",
+  "sourceUrl": "https://www.wordstream.com/keywords",
+  "readVia": "WordStream Free Keyword Tool (Google Ads search volume), United States, 2026-12-28",
+  "geo": "US",
+  "unit": "monthly searches",
+  "unitKo": "월평균 검색량",
+  "title": {
+    "en": "Top Founder Advisory Searches",
+    "ko": "창업자 어드바이저리 인기 검색어"
+  },
+  "note": "Avg. monthly U.S. searches for founder-advisory terms.",
+  "rows": [
+    {
+      "keyword": "fractional cfo",
+      "keywordKo": "프랙셔널 CFO",
+      "volume": 8100,
+      "display": "8,100"
+    },
+    {
+      "keyword": "advisory board",
+      "keywordKo": "자문위원회",
+      "volume": 4400,
+      "display": "4,400"
+    },
+    {
+      "keyword": "fractional cmo",
+      "keywordKo": "프랙셔널 CMO",
+      "volume": 3600,
+      "display": "3,600"
+    },
+    {
+      "keyword": "business advisor",
+      "keywordKo": "비즈니스 어드바이저",
+      "volume": 3600,
+      "display": "3,600"
+    },
+    {
+      "keyword": "fractional cfo services",
+      "keywordKo": "프랙셔널 CFO 서비스",
+      "volume": 2900,
+      "display": "2,900"
+    },
+    {
+      "keyword": "outsourced cfo services",
+      "keywordKo": "아웃소싱 CFO 서비스",
+      "volume": 1000,
+      "display": "1,000"
+    },
+    {
+      "keyword": "startup advisor",
+      "keywordKo": "스타트업 어드바이저",
+      "volume": 590,
+      "display": "590"
+    }
+  ],
+  "measuredNotShown": [
+    {
+      "keyword": "fractional chief financial officer",
+      "volume": 8100,
+      "reason": "same Google Ads keyword group as fractional cfo"
+    },
+    {
+      "keyword": "fractional chief marketing officer",
+      "volume": 3600,
+      "reason": "same keyword group as fractional cmo"
+    },
+    {
+      "keyword": "fractional coos",
+      "volume": 1900,
+      "reason": "plural variant; row budget is 7"
+    },
+    {
+      "keyword": "cfo services near me",
+      "volume": 1600,
+      "reason": "local intent; row budget is 7"
+    },
+    {
+      "keyword": "fractional cfo near me",
+      "volume": 1000,
+      "reason": "local intent"
+    },
+    {
+      "keyword": "cfo services",
+      "volume": 880,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "part time cfo",
+      "volume": 880,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "virtual cfo services",
+      "volume": 720,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "fractional cmo services",
+      "volume": 590,
+      "reason": "row budget is 7"
+    },
+    {
+      "keyword": "startup mentor",
+      "volume": 480,
+      "reason": "row budget is 7"
+    }
+  ],
+  "excluded": [
+    {
+      "keyword": "manufacturing advisory service",
+      "volume": 201000,
+      "reason": "broad brand/category match surfaced from the business advisor seed; unrelated to founder advisory"
+    },
+    {
+      "keyword": "financial advisory",
+      "volume": 201000,
+      "reason": "wealth-management intent; unrelated to founder advisory"
+    },
+    {
+      "keyword": "business consulting business",
+      "volume": 22200,
+      "reason": "generic consulting category, not founder advisory"
+    }
+  ],
+  "seeds": [
+    "fractional cfo",
+    "fractional cmo",
+    "startup advisor",
+    "business advisor",
+    "cfo services",
+    "advisory services",
+    "advisory board",
+    "fractional executive",
+    "startup mentor"
+  ],
+  "noteData": "US monthly average searches from Google Ads data, read through the WordStream Free Keyword Tool on 2026-12-28. Category terms only; no brand names.",
+  "show": 7
+}

@@ -1,0 +1,796 @@
+{
+  "reviews": [],
+  "ratings": [],
+  "feedback": [],
+  "checkedAt": "2026-12-28",
+  "officialSources": [
+    {
+      "url": "https://advsry.org/#contact",
+      "type": "official website"
+    },
+    {
+      "url": "https://wellfound.com/jobs/5305482-growth-marketer-project-based-remote",
+      "type": "job description"
+    }
+  ],
+  "competitorReviews": [
+    {
+      "id": "tr-6a998af004c1c7c2fe6104ed",
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-09-03",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Useless site",
+      "titleI18n": [
+        "Useless site",
+        "쓸모없는 사이트"
+      ],
+      "summary": [
+        "Says AdvisoryCloud stops following through on positions once you sign up, the positions offered are bogus, and auto-billed charges are very hard to reverse.",
+        "가입 후에는 자문 자리가 이어지지 않고 제시된 자리도 허위이며, 자동 결제를 되돌리기도 매우 어렵다는 불만."
+      ],
+      "text": "Says AdvisoryCloud stops following through on positions once you sign up, the positions offered are bogus, and auto-billed charges are very hard to reverse.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/advisorycloud-com",
+      "listingUrl": "https://trustreviews.io/business/advisorycloud-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a84716c7a91d7fcdfebe1a4",
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "BAD CUSTOMER SERVICE!",
+      "titleI18n": [
+        "BAD CUSTOMER SERVICE!",
+        "최악의 고객 서비스!"
+      ],
+      "summary": [
+        "Says months of trying to use the platform went nowhere and customer service missed four scheduled calls, with no other way to reach the company.",
+        "몇 달간 플랫폼을 쓰려 해도 성과가 없었고 고객지원이 예약된 통화에 4번이나 불참했으며 연락할 방법도 없다는 불만."
+      ],
+      "text": "Says months of trying to use the platform went nowhere and customer service missed four scheduled calls, with no other way to reach the company.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/advisorycloud-com",
+      "listingUrl": "https://trustreviews.io/business/advisorycloud-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a79d7c1aca4d1938f8c28d7",
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-08-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Unresponsive customer service and unauthorized renewal charges",
+      "titleI18n": [
+        "Unresponsive customer service and unauthorized renewal charges",
+        "무응답 고객 서비스와 무단 갱신 결제"
+      ],
+      "summary": [
+        "Says membership was cancelled through the official form before renewal but $495 was still charged, with zero reply to refund emails.",
+        "공식 양식으로 갱신 전에 해지했는데도 495달러가 결제됐고 환불 메일에 답이 전혀 없다는 주장."
+      ],
+      "text": "Says membership was cancelled through the official form before renewal but $495 was still charged, with zero reply to refund emails.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/advisorycloud-com",
+      "listingUrl": "https://trustreviews.io/business/advisorycloud-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a6e13c4cbc472a888f1c21f",
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-08-01",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Buyer beware!",
+      "titleI18n": [
+        "Buyer beware!",
+        "구매자 주의!"
+      ],
+      "summary": [
+        "Says billing resumed without notice after a phone request to put the account on hold, refund requests were deflected, and unlike comparable services there is no satisfaction guarantee.",
+        "전화로 계정 일시정지를 요청했는데도 예고 없이 결제가 재개됐고, 환불 요청은 관리 검토만 반복됐으며 만족 보장도 없다는 불만."
+      ],
+      "text": "Says billing resumed without notice after a phone request to put the account on hold, refund requests were deflected, and unlike comparable services there is no satisfaction guarantee.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/advisorycloud-com",
+      "listingUrl": "https://trustreviews.io/business/advisorycloud-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6ad172258331fea52cb06146",
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-10-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The commuincation was poor",
+      "titleI18n": [
+        "The commuincation was poor",
+        "커뮤니케이션이 형편없었다"
+      ],
+      "summary": [
+        "Says communication was poor, the client was overcharged, and the project ran wildly over budget and remains unfinished.",
+        "소통이 형편없었고 과금이 과다했으며 프로젝트가 예산을 크게 초과한 채 아직 끝나지 않았다는 불만."
+      ],
+      "text": "Says communication was poor, the client was overcharged, and the project ran wildly over budget and remains unfinished.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/toptal-com",
+      "listingUrl": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6ab4761b5babd04a54331098",
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-09-24",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Discriminatory selection process",
+      "titleI18n": [
+        "Discriminatory selection process",
+        "차별적인 선발 과정"
+      ],
+      "summary": [
+        "A UX designer with 18 years of experience says they passed initial screening but were rejected at the video stage because of their Italian accent.",
+        "경력 18년의 UX 디자이너가 1차 심사를 통과했지만 영상 단계에서 이탈리아 억양을 이유로 탈락했다고 주장."
+      ],
+      "text": "A UX designer with 18 years of experience says they passed initial screening but were rejected at the video stage because of their Italian accent.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/toptal-com",
+      "listingUrl": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a8478739104f9a7b81d7363",
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-08-18",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Continued Billing After Confirmed Cancellation",
+      "titleI18n": [
+        "Continued Billing After Confirmed Cancellation",
+        "해지 확인 후에도 이어지는 결제"
+      ],
+      "summary": [
+        "Says Toptal charged a $79 monthly membership fee but could not provide the talent level sought, and billing continued after the membership was cancelled in writing.",
+        "월 79달러 멤버십 요금이 청구됐지만 원하는 수준의 인재를 만나지 못했고, 서면으로 해지한 뒤에도 결제가 이어졌다는 주장."
+      ],
+      "text": "Says Toptal charged a $79 monthly membership fee but could not provide the talent level sought, and billing continued after the membership was cancelled in writing.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/toptal-com",
+      "listingUrl": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6abb9854ff463b1493f100f2",
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 2,
+      "date": "2026-09-29",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Screening test at Toptal",
+      "titleI18n": [
+        "Screening test at Toptal",
+        "토프탈 스크리닝 테스트"
+      ],
+      "summary": [
+        "Calls the screening test results fictional and the team communication muddled.",
+        "스크리닝 테스트 결과가 사실과 다르다고 보고, 팀의 소통도 혼란스러웠다고 평가."
+      ],
+      "text": "Calls the screening test results fictional and the team communication muddled.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/toptal-com",
+      "listingUrl": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6ae53f0998f1930651aae493",
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-10-31",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Complete waste of time",
+      "titleI18n": [
+        "Complete waste of time",
+        "완전한 시간 낭비"
+      ],
+      "summary": [
+        "A one-line review calling the engagement a complete waste of time.",
+        "거래가 완전한 시간 낭비였다는 한 줄 평가."
+      ],
+      "text": "A one-line review calling the engagement a complete waste of time.",
+      "topic": "value",
+      "url": "https://trustreviews.io/business/toptal-com",
+      "listingUrl": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a6222fc1fca113d27bdbaf0",
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 3,
+      "date": "2026-07-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "The Account management was inconsistent.",
+      "titleI18n": [
+        "The Account management was inconsistent.",
+        "계정 관리가 일관성이 없었다."
+      ],
+      "summary": [
+        "A three-star review whose only comment is that account management was inconsistent.",
+        "계정 관리가 일관성이 없었다는 한 줄 평가(3점)."
+      ],
+      "text": "A three-star review whose only comment is that account management was inconsistent.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "listingUrl": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a689d3a16d943fd2da3ed64",
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 5,
+      "date": "2026-07-28",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Top-tier talent + kind-hearted people",
+      "titleI18n": [
+        "Top-tier talent + kind-hearted people",
+        "최고 수준의 인재와 다정한 사람들"
+      ],
+      "summary": [
+        "Praises email strategist Amanda, who worked with their D2C brands for over a year and consistently delivered professional, on-time work.",
+        "1년 넘게 D2C 브랜드의 이메일 마케팅을 맡은 Amanda가 전문적이고 제때 결과물을 냈다고 칭찬."
+      ],
+      "text": "Praises email strategist Amanda, who worked with their D2C brands for over a year and consistently delivered professional, on-time work.",
+      "topic": "value",
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "listingUrl": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6aaa98cb92529d85b1ffb47a",
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 5,
+      "date": "2026-09-16",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "I worked with David for close to a…",
+      "titleI18n": [
+        "I worked with David for close to a…",
+        "David와 1년 가까이 일했습니다"
+      ],
+      "summary": [
+        "Says David helped get their marketing initiatives running and plan the strategy going forward.",
+        "David가 마케팅 활동을 시작하고 향후 전략을 짜는 데 큰 도움이 됐다고 평가."
+      ],
+      "text": "Says David helped get their marketing initiatives running and plan the strategy going forward.",
+      "topic": "value",
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "listingUrl": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6ac7dbbd0581a37f57076239",
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 5,
+      "date": "2026-10-08",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Helped us build our marketing from the ground up",
+      "titleI18n": [
+        "Helped us build our marketing from the ground up",
+        "마케팅을 처음부터 함께 세워줬습니다"
+      ],
+      "summary": [
+        "Songcry founders say MarketerHire quickly matched them with Reggie as a fractional marketing lead who shaped their voice and launch plan.",
+        "Songcry 창업자들은 MarketerHire가 프랙셔널 마케팅 리드 Reggie를 빠르게 매칭해 브랜드 목소리와 론칭 계획을 잡아줬다고 평가."
+      ],
+      "text": "Songcry founders say MarketerHire quickly matched them with Reggie as a fractional marketing lead who shaped their voice and launch plan.",
+      "topic": "value",
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "listingUrl": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6acb3f2ea39e1f516a6337ea",
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 5,
+      "date": "2026-10-11",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Expert talent and outstanding support",
+      "titleI18n": [
+        "Expert talent and outstanding support",
+        "전문 인재와 뛰어난 지원"
+      ],
+      "summary": [
+        "Praises the placed professionals as true experts and the success team as responsive and professional.",
+        "매칭된 전문가들의 실력과 성공팀의 빠른 응대를 칭찬."
+      ],
+      "text": "Praises the placed professionals as true experts and the success team as responsive and professional.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "listingUrl": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6b0146fd8e81908b2a806ef2",
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-21",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Useless platform. Never even think of trying",
+      "titleI18n": [
+        "Useless platform. Never even think of trying",
+        "쓸모없는 플랫폼, 시도조차 하지 마세요"
+      ],
+      "summary": [
+        "Says three months of subscription and bidding brought no responses, and that top seller listings look fake.",
+        "3개월간 구독료를 내고 입찰했지만 응답이 없었고 상위 판매자 목록은 가짜로 보인다는 불만."
+      ],
+      "text": "Says three months of subscription and bidding brought no responses, and that top seller listings look fake.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/contra-com",
+      "listingUrl": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6afeba6c051cdf65ad070afc",
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-19",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Contra is a fraud site and making…",
+      "titleI18n": [
+        "Contra is a fraud site and making…",
+        "Contra는 사기 사이트"
+      ],
+      "summary": [
+        "Says nobody gets work from the site and tells others to stop registering.",
+        "이 사이트로 일을 받는 사람이 없으니 가입하지 말라는 주장."
+      ],
+      "text": "Says nobody gets work from the site and tells others to stop registering.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/contra-com",
+      "listingUrl": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6aec54948cd59ce839f40ac5",
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-05",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Got scammed here and they didn't care…",
+      "titleI18n": [
+        "Got scammed here and they didn't care…",
+        "사기를 당했는데 플랫폼은 관심 없음"
+      ],
+      "summary": [
+        "Says a freelancer took the work without delivering and Contra has not acknowledged it in six months.",
+        "프리랜서가 결과물 없이 사라졌는데 6개월째 플랫폼이 아무 답도 없다는 불만."
+      ],
+      "text": "Says a freelancer took the work without delivering and Contra has not acknowledged it in six months.",
+      "topic": "trust",
+      "url": "https://trustreviews.io/business/contra-com",
+      "listingUrl": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6acfe14804d714d0043f6c3a",
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-10-14",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Do NOT bring your own clients to Contra",
+      "titleI18n": [
+        "Do NOT bring your own clients to Contra",
+        "자기 고객을 Contra로 데려오지 마세요"
+      ],
+      "summary": [
+        "A one-line warning against bringing your own clients onto Contra.",
+        "자기 고객을 Contra로 데려오지 말라는 한 줄 경고."
+      ],
+      "text": "A one-line warning against bringing your own clients onto Contra.",
+      "topic": "other",
+      "url": "https://trustreviews.io/business/contra-com",
+      "listingUrl": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6a50ad426c1eb7f3867132f6",
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-07-10",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Lack of support",
+      "titleI18n": [
+        "Lack of support",
+        "지원 부재"
+      ],
+      "summary": [
+        "Says hiring freelancers is a nightmare because the app limits and deletes messages, wiping the whole inbox, and support only angers users.",
+        "메시지가 제한·삭제되며 받은편지함이 통째로 사라져 프리랜서 채용이 악몽 같았고, 지원팀은 오히려 화를 냈다는 불만."
+      ],
+      "text": "Says hiring freelancers is a nightmare because the app limits and deletes messages, wiping the whole inbox, and support only angers users.",
+      "topic": "support",
+      "url": "https://trustreviews.io/business/contra-com",
+      "listingUrl": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tp-floris-nijenhuis-20260815",
+      "companyId": "clarity",
+      "company": "Clarity (clarity.fm)",
+      "platform": "Trustpilot",
+      "rating": 1,
+      "date": "2026-08-15",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Poor experience for 1st call back on the platform in years",
+      "titleI18n": [
+        "Poor experience for 1st call back on the platform in years",
+        "오랜만에 돌아온 플랫폼에서의 첫 통화가 형편없었습니다"
+      ],
+      "summary": [
+        "Says the booked expert could not connect, the call dropped mid-session, support answered only about the unpaid balance, and the product feels frozen in 2016.",
+        "예약한 전문가가 통화에 연결되지 않고 통화가 중간에 끊겼는데 지원팀은 미결제 금액만 언급했으며, 서비스가 2016년에 멈춘 듯하다는 불만."
+      ],
+      "text": "Says the booked expert could not connect, the call dropped mid-session, support answered only about the unpaid balance, and the product feels frozen in 2016.",
+      "topic": "support",
+      "url": "https://www.trustpilot.com/review/clarity.fm",
+      "listingUrl": "https://www.trustpilot.com/review/clarity.fm",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6b0485fa50b9fc632db42d24",
+      "companyId": "upwork",
+      "company": "Upwork",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-23",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Requiring Applicants to Pay to Apply for Jobs is a Scam",
+      "titleI18n": [
+        "Requiring Applicants to Pay to Apply for Jobs is a Scam",
+        "지원하려면 돈을 내야 하는 건 사기"
+      ],
+      "summary": [
+        "Complains that freelancers must buy credits just to apply and that most listings are ghost jobs.",
+        "지원하려면 크레딧을 사야 하고 대부분의 공고가 유령 일자리라는 불만."
+      ],
+      "text": "Complains that freelancers must buy credits just to apply and that most listings are ghost jobs.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/upwork-com",
+      "listingUrl": "https://trustreviews.io/business/upwork-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6b02f42573a9a9f1394604a8",
+      "companyId": "upwork",
+      "company": "Upwork",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-22",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Warning for Freelancers Using Upwork",
+      "titleI18n": [
+        "Warning for Freelancers Using Upwork",
+        "Upwork 프리랜서를 위한 경고"
+      ],
+      "summary": [
+        "Says the 15% commission plus job posts that almost never hire drain paid Connects with zero return.",
+        "15% 수수료에 더해 실제 채용으로 거의 이어지지 않는 공고가 유료 Connects만 소모시킨다는 주장."
+      ],
+      "text": "Says the 15% commission plus job posts that almost never hire drain paid Connects with zero return.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/upwork-com",
+      "listingUrl": "https://trustreviews.io/business/upwork-com",
+      "collectedAt": "2026-12-28"
+    },
+    {
+      "id": "tr-6aff9ef85719549a54008d17",
+      "companyId": "upwork",
+      "company": "Upwork",
+      "platform": "TrustReviews",
+      "rating": 1,
+      "date": "2026-11-20",
+      "dateBasis": "published",
+      "kind": "review",
+      "origin": "public_review_listing",
+      "title": "Greedy people",
+      "titleI18n": [
+        "Greedy people",
+        "욕심 많은 사람들"
+      ],
+      "summary": [
+        "Says contract fees are too high and a different platform would be better.",
+        "계약 수수료가 너무 비싸 다른 플랫폼을 쓰는 편이 낫다는 불만."
+      ],
+      "text": "Says contract fees are too high and a different platform would be better.",
+      "topic": "pricing",
+      "url": "https://trustreviews.io/business/upwork-com",
+      "listingUrl": "https://trustreviews.io/business/upwork-com",
+      "collectedAt": "2026-12-28"
+    }
+  ],
+  "competitorRatings": [
+    {
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "Trustpilot",
+      "rating": 3.3,
+      "reviewCount": 1528,
+      "url": "https://www.trustpilot.com/review/www.advisorycloud.com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "12",
+        "2": "2",
+        "3": "3",
+        "4": "12",
+        "5": "71"
+      },
+      "notes": "Trustpilot page (read in browser tab): 3.3 Average, 1,528 reviews (shown as 2K), 9 reviews in the last 12 months; claimed profile, paid Trustpilot subscription; has not replied to negative reviews."
+    },
+    {
+      "companyId": "advisorycloud",
+      "company": "AdvisoryCloud",
+      "platform": "TrustReviews",
+      "rating": 3.7,
+      "reviewCount": 145,
+      "url": "https://trustreviews.io/business/advisorycloud-com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "26",
+        "2": "2",
+        "3": "3",
+        "4": "12",
+        "5": "56"
+      },
+      "notes": "Aggregator page data-counts: 1★ 38, 2★ 3, 3★ 5, 4★ 18, 5★ 81 of 145; reviews marked \"Imported\"."
+    },
+    {
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "Trustpilot",
+      "rating": 4.8,
+      "reviewCount": 2643,
+      "url": "https://www.trustpilot.com/review/toptal.com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "4",
+        "2": "<1",
+        "3": "<1",
+        "4": "5",
+        "5": "89"
+      },
+      "notes": "Trustpilot page: 4.8 Excellent, 2,643 reviews, 532 in the last 12 months; replies to 17% of negative reviews."
+    },
+    {
+      "companyId": "toptal",
+      "company": "Toptal",
+      "platform": "TrustReviews",
+      "rating": 4.9,
+      "reviewCount": 149,
+      "url": "https://trustreviews.io/business/toptal-com",
+      "collectedAt": "2026-12-28",
+      "notes": "Aggregator page: 4.9 average of 149 reviews (1★ 4, 2★ 1, 4★ 2, 5★ 142)."
+    },
+    {
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "Trustpilot",
+      "rating": 4.8,
+      "reviewCount": 337,
+      "url": "https://www.trustpilot.com/review/marketerhire.com",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "5",
+        "2": "2",
+        "3": "<1",
+        "4": "4",
+        "5": "88"
+      },
+      "notes": "Trustpilot page: 4.8 Excellent, 337 reviews, 23 in the last 12 months; replies to 100% of negative reviews."
+    },
+    {
+      "companyId": "marketerhire",
+      "company": "MarketerHire",
+      "platform": "TrustReviews",
+      "rating": 4.7,
+      "reviewCount": 149,
+      "url": "https://trustreviews.io/business/marketerhire-com",
+      "collectedAt": "2026-12-28",
+      "notes": "Aggregator page: 4.7 average of 149 reviews (1★ 8, 2★ 3, 3★ 1, 4★ 7, 5★ 130)."
+    },
+    {
+      "companyId": "clarity",
+      "company": "Clarity (clarity.fm)",
+      "platform": "Trustpilot",
+      "rating": 3.2,
+      "reviewCount": 1,
+      "url": "https://www.trustpilot.com/review/clarity.fm",
+      "collectedAt": "2026-12-28",
+      "distribution": {
+        "1": "100"
+      },
+      "notes": "Trustpilot page: unclaimed profile, 3.2 Average from a single review (1★, Aug 2026); 1 review in the last 12 months."
+    },
+    {
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "Trustpilot",
+      "rating": 2.1,
+      "reviewCount": 80,
+      "url": "https://www.trustpilot.com/review/contra.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Rating shown in the Trustpilot \"People also looked at\" module on MarketerHire/Toptal pages (contra.com 2.1 (80)); the Contra Trustpilot page itself was not opened."
+    },
+    {
+      "companyId": "contra",
+      "company": "Contra",
+      "platform": "TrustReviews",
+      "rating": 2.2,
+      "reviewCount": 69,
+      "url": "https://trustreviews.io/business/contra-com",
+      "collectedAt": "2026-12-28",
+      "notes": "Aggregator page: 2.2 average of 69 reviews (1★ 45, 2★ 3, 4★ 1, 5★ 20)."
+    },
+    {
+      "companyId": "growthmentor",
+      "company": "GrowthMentor",
+      "platform": "Trustpilot",
+      "rating": 4.8,
+      "reviewCount": 175,
+      "url": "https://www.trustpilot.com/review/growthmentor.io",
+      "collectedAt": "2026-12-28",
+      "notes": "Rating shown in the \"People also looked at\" module on the growthmentor.com Trustpilot page (growthmentor.io 4.8 (175)); growthmentor.com itself has 0 reviews."
+    },
+    {
+      "companyId": "upwork",
+      "company": "Upwork",
+      "platform": "Trustpilot",
+      "rating": 4.2,
+      "reviewCount": 18000,
+      "url": "https://www.trustpilot.com/review/upwork.com",
+      "collectedAt": "2026-12-28",
+      "notes": "Shown in the Trustpilot module on Toptal/MarketerHire pages as \"upwork.com 4.2 (18K)\" - the count is the rounded 18K figure, not exact."
+    },
+    {
+      "companyId": "upwork",
+      "company": "Upwork",
+      "platform": "TrustReviews",
+      "rating": 3.7,
+      "reviewCount": 499,
+      "url": "https://trustreviews.io/business/upwork-com",
+      "collectedAt": "2026-12-28",
+      "notes": "Aggregator page: 3.7 average of 499 review imports (1★ 23, 2★ 5, 3★ 170, 4★ 200, 5★ 101)."
+    }
+  ],
+  "competitorCoverage": {
+    "method": "Collected sample from public review pages; not representative of all reviews. Public rating independent of sample.",
+    "checkedAt": "2026-12-28",
+    "pages": [],
+    "counts": {
+      "advisorycloud": 4,
+      "toptal": 5,
+      "marketerhire": 5,
+      "contra": 5,
+      "clarity": 1,
+      "upwork": 3
+    }
+  },
+  "brandLogos": {
+    "advisorycloud": "",
+    "toptal": "",
+    "marketerhire": "",
+    "clarity": "",
+    "contra": "",
+    "growthmentor": "",
+    "upwork": ""
+  },
+  "names": {
+    "the-advisory": "The Advisory",
+    "advisorycloud": "AdvisoryCloud",
+    "toptal": "Toptal",
+    "marketerhire": "MarketerHire",
+    "clarity": "Clarity (clarity.fm)",
+    "contra": "Contra",
+    "growthmentor": "GrowthMentor",
+    "upwork": "Upwork"
+  },
+  "profiles": {
+    "the-advisory": {
+      "model": [
+        "Curated advisor network / business development advisory",
+        "큐레이션 어드바이저 네트워크·사업개발 자문"
+      ],
+      "price": [
+        "From Not published",
+        "시작가 Not published"
+      ],
+      "priceUrl": "https://advsry.org/#contact",
+      "difference": [
+        "The Advisory is a New York-based advisory and business development firm that keeps a handpicked network of fifteen advisors across five domains (Capital Markets, Branding, Strategy, Technology, Legal) and deliberately matches selected advisors one-to-one with founder-led companies.",
+        "The Advisory는 뉴욕에 본사를 둔 자문·사업개발 회사로, 다섯 개 영역(자본시장·브랜딩·전략·기술·법률)에 걸쳐 15명의 선별된 어드바이저를 보유하고, 파운더가 이끄는 기업에 필요한 어드바이저를 의도적으로 1:1 매칭한다."
+      ]
+    }
+  },
+  "ownId": "the-advisory"
+}

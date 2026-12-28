@@ -1,0 +1,21 @@
+{
+  "brand": "The Advisory",
+  "domain": "advsry.org",
+  "markets": [
+    "US",
+    "EU"
+  ],
+  "jobRole": "Growth Marketer (Project-Based, Remote)",
+  "features": [
+    "ai-chat",
+    "ai-summary",
+    "judgement",
+    "creator-scout",
+    "keyword-research",
+    "source-extraction",
+    "traffic-estimate",
+    "competitor-benchmark"
+  ],
+  "generatedAt": "2026-12-27T16:32:58.701Z",
+  "basis": "factory/api-profile.mjs: company country/audience signals + job posting location"
+}

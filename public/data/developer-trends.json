@@ -1,0 +1,86 @@
+{
+  "collectedAt": "2026-12-28",
+  "source": "Google Trends",
+  "sourceUrl": "https://trends.google.com/trends/explore?date=2026-10-27%202026-12-26&q=b2b%20sales%2Cb2b%20saas%2Cai%20agents%2Cai%20sales%20agent%2Cmastermind&hl=en-US",
+  "geo": "Worldwide",
+  "title": {
+    "en": "Emerging Founder-Led Demand",
+    "ko": "떠오르는 파운더 주도 기업 수요"
+  },
+  "window": {
+    "last": [
+      "2026-11-27",
+      "2026-12-26"
+    ],
+    "prev": [
+      "2026-10-27",
+      "2026-11-25"
+    ]
+  },
+  "metric": "Google Trends search interest index (5 queries compared on one scale, 61-day peak = 100), 30-day daily average",
+  "metricKo": "구글 트렌드 검색 관심도 지수(5개 키워드 비교, 61일 최고치=100), 30일 일 평균",
+  "tested": 354,
+  "note": "Google Trends search interest, five queries compared on one scale (61-day peak = 100), daily average of the last 30 days (Nov 27 - Dec 26, 2026) vs the previous 30 days (Oct 27 - Nov 25, 2026). Researched The Advisory first - advsry.org, its LinkedIn and Wellfound pages and both live roles: a New York firm that places advisors alongside founder-led companies (fifteen advisors, three each in Capital Markets, Branding, Strategy, Technology and Legal; advisors paid mainly in equity) and is hiring an Acquisitions Lead for Chapter 7/11 and Section 363 distressed-asset purchases. Queries were built from that business, not from the company name. Most of the advisory, capital and legal vocabulary fell over the holiday window (advisory board, venture capital, general counsel, private equity, due diligence, business acquisition) and the bankruptcy cluster was flat or too small to sample (chapter 11 +2.4%, bankruptcy +4.5%). The five shown are the clean risers inside the firm's own territory - the founder-led B2B companies it serves (b2b sales +30.5%, b2b saas +32.1%), their Technology domain (ai agents +15.3%, ai sales agent +130.4%) and peer advisory (mastermind +8.5%) - each with a fully reported prior period and a rise that holds into the final two weeks. Excluded: low-volume terms whose prior 30 days are mostly zero (founder-led, founder-led sales, advisor agreement, advisor equity, board of advisors), one-off spikes (fractional cfo, cfo services on Dec 8-9) and generic year-end planning terms (2027 planning, 2027 goals, 2027 predictions).",
+  "fields": [
+    {
+      "id": "field-1",
+      "query": "ai sales agent",
+      "en": "AI sales agent",
+      "ko": "AI 영업 에이전트",
+      "shortEn": "AI sales agent",
+      "shortKo": "AI 영업 에이전트",
+      "prev": 2.2,
+      "last": 5.1,
+      "growth": 130.4,
+      "breakout": false
+    },
+    {
+      "id": "field-2",
+      "query": "b2b saas",
+      "en": "B2B SaaS",
+      "ko": "B2B SaaS",
+      "shortEn": "B2B SaaS",
+      "shortKo": "B2B SaaS",
+      "prev": 8.4,
+      "last": 11.1,
+      "growth": 32.1,
+      "breakout": false
+    },
+    {
+      "id": "field-3",
+      "query": "b2b sales",
+      "en": "B2B sales",
+      "ko": "B2B 영업",
+      "shortEn": "B2B sales",
+      "shortKo": "B2B 영업",
+      "prev": 9.1,
+      "last": 11.8,
+      "growth": 30.5,
+      "breakout": false
+    },
+    {
+      "id": "field-4",
+      "query": "ai agents",
+      "en": "AI agents",
+      "ko": "AI 에이전트",
+      "shortEn": "AI agents",
+      "shortKo": "AI 에이전트",
+      "prev": 58.6,
+      "last": 67.6,
+      "growth": 15.3,
+      "breakout": false
+    },
+    {
+      "id": "field-5",
+      "query": "mastermind",
+      "en": "Mastermind",
+      "ko": "마스터마인드",
+      "shortEn": "Mastermind",
+      "shortKo": "마스터마인드",
+      "prev": 21.8,
+      "last": 23.6,
+      "growth": 8.5,
+      "breakout": false
+    }
+  ]
+}

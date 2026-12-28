@@ -1,0 +1,220 @@
+{
+  "checkedAt": "2026-12-28",
+  "ownId": "the-advisory",
+  "title": {
+    "benchmark": {
+      "en": "Product Benchmark",
+      "ko": "제품 벤치마크"
+    }
+  },
+  "benchmark": {
+    "columns": [
+      {
+        "id": "the-advisory",
+        "name": "The Advisory",
+        "own": true
+      },
+      {
+        "id": "umbrex",
+        "name": "Umbrex"
+      },
+      {
+        "id": "intro",
+        "name": "Intro.co"
+      },
+      {
+        "id": "clarity",
+        "name": "Clarity.fm"
+      }
+    ],
+    "rows": [
+      {
+        "id": "advisor-directory",
+        "label": "Advisor directory",
+        "labelKo": "어드바이저 디렉터리",
+        "cells": {
+          "the-advisory": {
+            "v": "no",
+            "note": "No directory: \"We are not a search firm or a marketplace, and there is no directory to browse\" (checked: advsry.org #about, #domains, #contact).",
+            "noteKo": "디렉터리 없음: \"검색 회사도 마켓플레이스도 아니며 둘러볼 디렉터리가 없다\" (확인: advsry.org #about, #domains, #contact).",
+            "sourceUrl": "https://advsry.org/"
+          },
+          "umbrex": {
+            "v": "yes",
+            "note": "Public consultant directory with bios (location, firms, industry experience), filterable by location, service and industry.",
+            "noteKo": "위치·출신 회사·경력이 담긴 공개 컨설턴트 디렉터리, 위치·서비스·산업별 필터 제공.",
+            "sourceUrl": "https://umbrex.com/independent-consultants/"
+          },
+          "intro": {
+            "v": "yes",
+            "note": "Marketplace lists experts with bios, categories, filters and search: \"Discover and choose from our list of the world's most in-demand experts\".",
+            "noteKo": "마켓플레이스에서 전문가 프로필을 카테고리·필터·검색으로 둘러볼 수 있음.",
+            "sourceUrl": "https://intro.co/marketplace"
+          },
+          "clarity": {
+            "v": "yes",
+            "note": "\"Browse or search our community of experts\": public browse page with categories and per-expert listings.",
+            "noteKo": "\"전문가 커뮤니티를 둘러보고 검색\": 카테고리별 공개 전문가 목록 제공.",
+            "sourceUrl": "https://clarity.fm/browse"
+          }
+        }
+      },
+      {
+        "id": "book-and-pay-online",
+        "label": "Book & pay online",
+        "labelKo": "온라인 예약·결제",
+        "cells": {
+          "the-advisory": {
+            "v": "no",
+            "note": "No booking or payment: intake is a contact form or email (conversations@advsry.org) and every introduction is made by the team (checked: advsry.org #contact, #how-its-built).",
+            "noteKo": "예약·결제 없음: 문의 폼이나 이메일(conversations@advsry.org)로만 접수하고 모든 연결은 팀이 진행 (확인: advsry.org #contact, #how-its-built).",
+            "sourceUrl": "https://advsry.org/"
+          },
+          "umbrex": {
+            "v": "no",
+            "note": "Human-led intake: \"Tell us about your project\", a short call, then bios within 24-48 hours; contracts run through Umbrex with no self-serve booking or payment (checked: umbrex.com/about, /contact-us).",
+            "noteKo": "사람 중심 진행: 프로젝트 문의, 통화, 24~48시간 내 바이오 소개, 계약은 Umbrex 경유. 셀프 예약·결제 없음 (확인: umbrex.com/about, /contact-us).",
+            "sourceUrl": "https://umbrex.com/about/"
+          },
+          "intro": {
+            "v": "yes",
+            "note": "\"Once you find a time that works for you, pay to book a session\"; profiles show next available times and a Select/Book flow.",
+            "noteKo": "\"가능한 시간을 고르고 결제하면 예약 완료\": 프로필에서 다음 가능 시간을 보고 바로 결제.",
+            "sourceUrl": "https://intro.co/faq"
+          },
+          "clarity": {
+            "v": "yes",
+            "note": "Request a Call: pick 3 dates/times, get pre-charged for the estimated length at the expert's per-minute rate, adjusted after the call.",
+            "noteKo": "통화 요청: 날짜·시간 3개를 고르고 분당 요금으로 예상 금액을 선결제, 통화 후 실제 길이로 정산.",
+            "sourceUrl": "https://clarity.fm/how-it-works"
+          }
+        }
+      },
+      {
+        "id": "published-pricing",
+        "label": "Published pricing",
+        "labelKo": "가격 공개",
+        "cells": {
+          "the-advisory": {
+            "v": "no",
+            "note": "No pricing or fees stated; advisor compensation is described only as \"primarily equity\" (checked: advsry.org #for-founders, #for-advisors, #contact).",
+            "noteKo": "가격·수수료 공개 없음: 어드바이저 보상은 \"주로 지분\"이라는 설명만 (확인: advsry.org #for-founders, #for-advisors, #contact).",
+            "sourceUrl": "https://advsry.org/"
+          },
+          "umbrex": {
+            "v": "partial",
+            "note": "\"Projects we staff are invoiced through Umbrex. We add a modest margin\": fee model disclosed, but no rates or percentages published.",
+            "noteKo": "\"프로젝트는 Umbrex를 통해 청구되며 소폭 마진을 더한다\": 방식만 공개, 요율·금액은 미공개.",
+            "sourceUrl": "https://umbrex.com/about/"
+          },
+          "intro": {
+            "v": "yes",
+            "note": "Every listing shows a session price (e.g. $500 per session), monthly plans are priced ($2,800/month), and expert commission is published (30% marketplace / 10% own bookings).",
+            "noteKo": "모든 목록에 세션 가격 표시(예: 세션 $500), 월간 플랜 가격($2,800/월)과 수수료(마켓플레이스 30%/자체 예약 10%) 공개.",
+            "sourceUrl": "https://intro.co/experts"
+          },
+          "clarity": {
+            "v": "yes",
+            "note": "Per-minute rate on every listing (e.g. $5 per minute) and a published 15% expert service fee.",
+            "noteKo": "모든 목록에 분당 요금 표시(예: 분당 $5), 전문가 수수료 15% 공개.",
+            "sourceUrl": "https://clarity.fm/help/articles/46/what-is-the-clarity-service-fee"
+          }
+        }
+      },
+      {
+        "id": "ratings-and-reviews",
+        "label": "Ratings & reviews",
+        "labelKo": "평점·리뷰",
+        "cells": {
+          "the-advisory": {
+            "v": "no",
+            "note": "No advisor profiles, ratings or client reviews on the site (checked: advsry.org #about, #domains, #how-its-built).",
+            "noteKo": "사이트에 어드바이저 프로필·평점·고객 리뷰 없음 (확인: advsry.org #about, #domains, #how-its-built).",
+            "sourceUrl": "https://advsry.org/"
+          },
+          "umbrex": {
+            "v": "partial",
+            "note": "Client testimonials on the homepage attributed by role (\"What's it like to work with Umbrex? Ask our clients\"), but no per-consultant ratings or reviews.",
+            "noteKo": "홈페이지에 직함만 표기된 고객 추천사가 있으나 컨설턴트별 평점·리뷰는 없음.",
+            "sourceUrl": "https://umbrex.com/"
+          },
+          "intro": {
+            "v": "yes",
+            "note": "5.0 (63) star rating and dated client reviews on each expert profile, with a \"More reviews\" link.",
+            "noteKo": "전문가 프로필마다 5.0(63) 평점과 날짜가 적힌 고객 리뷰 공개.",
+            "sourceUrl": "https://intro.co/alliwebb"
+          },
+          "clarity": {
+            "v": "yes",
+            "note": "\"Reviews (145)\" with dated client reviews on expert profiles; \"You can then leave a rating and review for the expert\"; 4.8/5 average star rating.",
+            "noteKo": "전문가 프로필에 날짜별 고객 리뷰(예: 145건) 공개, 통화 후 평점·리뷰 작성, 평균 평점 4.8/5.",
+            "sourceUrl": "https://clarity.fm/stuartmacdonald/expertise/business-strategy-marketing"
+          }
+        }
+      },
+      {
+        "id": "refund-guarantee",
+        "label": "Refund guarantee",
+        "labelKo": "환불 보장",
+        "cells": {
+          "the-advisory": {
+            "v": "no",
+            "note": "No refund or satisfaction guarantee stated (checked: advsry.org #for-founders, #how-its-built, #contact).",
+            "noteKo": "환불·만족 보장 문구 없음 (확인: advsry.org #for-founders, #how-its-built, #contact).",
+            "sourceUrl": "https://advsry.org/"
+          },
+          "umbrex": {
+            "v": "partial",
+            "note": "\"You're never locked in. You can end a project early with no penalty\": exit flexibility, not a money-back guarantee.",
+            "noteKo": "\"락인 없이 위약금 없이 프로젝트를 조기 종료할 수 있다\": 종료 유연성이며 환불 보장은 아님.",
+            "sourceUrl": "https://umbrex.com/about/"
+          },
+          "intro": {
+            "v": "yes",
+            "note": "\"Our guarantee: find value in your first session or your money back\"; FAQ: \"let us know and we'll make things right\".",
+            "noteKo": "\"첫 세션에서 가치를 못 얻으면 환불\" 보장, FAQ도 \"알려주면 바로잡겠다\"고 명시.",
+            "sourceUrl": "https://intro.co/"
+          },
+          "clarity": {
+            "v": "partial",
+            "note": "\"If your call hasn't happened yet, you're eligible for a full refund, no questions asked\"; refunds for completed calls are reviewed case by case.",
+            "noteKo": "\"통화 전에는 질문 없이 전액 환불\", 완료된 통화는 사례별 검토 후 결정.",
+            "sourceUrl": "https://clarity.fm/help/articles/15/what-is-your-refund-policy"
+          }
+        }
+      }
+    ]
+  },
+  "basis": "Every cell comes from an official page fetched on 2026-12-28 (see cells.<company>.sourceUrl). yes = stated on an official page; partial = offered with a named limitation; no = not offered on the official pages checked.",
+  "checkedPages": {
+    "the-advisory": [
+      "https://advsry.org/"
+    ],
+    "umbrex": [
+      "https://www.umbrex.com/",
+      "https://umbrex.com/about/",
+      "https://umbrex.com/independent-consultants/",
+      "https://umbrex.com/join-our-community/",
+      "https://umbrex.com/services/strategy/",
+      "https://umbrex.com/contact-us/"
+    ],
+    "intro": [
+      "https://intro.co/",
+      "https://intro.co/marketplace",
+      "https://intro.co/faq",
+      "https://intro.co/experts",
+      "https://intro.co/about",
+      "https://intro.co/alliwebb"
+    ],
+    "clarity": [
+      "https://clarity.fm/",
+      "https://clarity.fm/how-it-works",
+      "https://clarity.fm/browse",
+      "https://clarity.fm/stuartmacdonald/expertise/business-strategy-marketing",
+      "https://clarity.fm/help",
+      "https://clarity.fm/help/articles/15/what-is-your-refund-policy",
+      "https://clarity.fm/help/articles/28/how-do-i-apply-to-be-an-expert",
+      "https://clarity.fm/help/articles/46/what-is-the-clarity-service-fee"
+    ]
+  }
+}

@@ -1,0 +1,127 @@
+{
+ "period": "2026-11",
+ "provider": "Vaneform",
+ "kind": "external estimate",
+ "rows": [
+  {
+   "name": "The Advisory",
+   "domain": "advsry.org",
+   "visits": 0,
+   "mom": 0,
+   "search": null,
+   "direct": null,
+   "source": "",
+   "period": "2026-11",
+   "group": "base",
+   "note": ""
+  },
+  {
+   "name": "Topmate",
+   "domain": "topmate.io",
+   "visits": 1820000,
+   "mom": -16.64,
+   "search": 9.8,
+   "direct": 37.4,
+   "source": "https://vaneform.com/e/topmate-io",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Expert-call marketplace where vetted operators and creators sell paid 1:1 sessions - the same paid-expert-call model as Clarity.fm and Intro.co, scaled to 1.8M visits."
+  },
+  {
+   "name": "Braintrust",
+   "domain": "usebraintrust.com",
+   "visits": 560890,
+   "mom": -23.08,
+   "search": 26.8,
+   "direct": 50.7,
+   "source": "https://vaneform.com/e/usebraintrust-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "AI talent network that matches companies with vetted independent experts for project work - the independent-expert supply Umbrex and Catalant also staff from."
+  },
+  {
+   "name": "Boardy",
+   "domain": "boardy.ai",
+   "visits": 495200,
+   "mom": 106.75,
+   "search": 11.8,
+   "direct": 58.8,
+   "source": "https://vaneform.com/e/boardy-ai",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "AI 'superconnector' that makes warm introductions for founders to investors, customers, talent and peers."
+  },
+  {
+   "name": "SCORE",
+   "domain": "score.org",
+   "visits": 398180,
+   "mom": -26.58,
+   "search": 24.6,
+   "direct": 39.8,
+   "source": "https://vaneform.com/e/score-org",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Nonprofit, SBA-backed mentoring network that matches founders and small-business owners with volunteer expert mentors - the free alternative to a curated advisor network."
+  },
+  {
+   "name": "ADPList",
+   "domain": "adplist.org",
+   "visits": 342170,
+   "mom": -3.68,
+   "search": 26.3,
+   "direct": 54.8,
+   "source": "https://vaneform.com/e/adplist-org",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Free 1:1 mentoring network of 30,000+ vetted mentors that founders and operators book by role, stage and goal."
+  },
+  {
+   "name": "Umbrex",
+   "domain": "umbrex.com",
+   "visits": 294300,
+   "mom": -14.02,
+   "search": 48.4,
+   "direct": 35.3,
+   "source": "https://vaneform.com/e/umbrex-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Membership network of independent management consultants, staffed on client projects."
+  },
+  {
+   "name": "MentorCruise",
+   "domain": "mentorcruise.com",
+   "visits": 191200,
+   "mom": -18.43,
+   "search": 29.8,
+   "direct": 54.2,
+   "source": "https://vaneform.com/e/mentorcruise-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Marketplace where founders book paid 1:1 mentors on monthly plans or single sessions - the closest smaller rival on the mentoring side."
+  },
+  {
+   "name": "CoFoundersLab",
+   "domain": "cofounderslab.com",
+   "visits": 180420,
+   "mom": 80.56,
+   "search": 6,
+   "direct": 64,
+   "source": "https://vaneform.com/e/cofounderslab-com",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Startup community where founders find co-founders, team members and advisors from a 400,000-member pool."
+  },
+  {
+   "name": "Intro.co",
+   "domain": "intro.co",
+   "visits": 122200,
+   "mom": -19.04,
+   "search": 26.5,
+   "direct": 35.7,
+   "source": "https://vaneform.com/e/intro-co",
+   "period": "2026-11",
+   "group": "competitor",
+   "note": "Marketplace to book video consultations with top business leaders, including fractional advisors."
+  }
+ ]
+}
